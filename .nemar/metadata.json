@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "dataset_id": "on008017",
-  "source": "openneuro",
-  "source_id": "ds008017",
+  "pipeline_stage": "enriched",
   "title": "Learning regularities in noise (ASRT MEG)",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Coumarane Tirou": {},
     "Oussame Abdoun": {},
@@ -12,27 +12,98 @@
     "Andrea Brovelli": {},
     "Marine Vernet": {},
     "Dezső Németh": {},
-    "Romain Quentin": {}
+    "Romain Quentin": {
+      "orcid": "0000-0001-7659-3605"
+    }
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008017.v1.0.0",
       "identifier_type": "DOI",
       "relation_type": "IsIdenticalTo"
+    },
+    {
+      "identifier": "10.1038/s41467-026-74824-0",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on008017",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008017",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.21105/joss.01896",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/sdata.2018.110",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/s41467-024-74824-0",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.7.0",
-  "recording_modality": [
+  "resource_type_general": "Dataset",
+  "modalities": [
     "anat",
     "beh",
     "meg"
   ],
-  "datatypes": [
-    "anat",
-    "beh",
-    "meg"
-  ]
+  "resource_type_specific": "Structural MRI Dataset",
+  "sizes": [
+    "0.0 KB (1 files)"
+  ],
+  "formats": [
+    ".csv",
+    ".fif",
+    ".gz",
+    ".json",
+    ".md",
+    ".tsv",
+    ".xlsx"
+  ],
+  "description": "This dataset comprises magnetoencephalography (MEG) recordings from participants performing the cued Alternating Serial Reaction Time (ASRT) task, a visuo-motor paradigm requiring responses to sequentially presented directional cues. The ASRT task is designed to investigate implicit learning of statistical regularities embedded within seemingly random stimulus sequences, making this dataset valuable for studying motor learning and implicit cognition using non-invasive neuroimaging.",
+  "methods_description": "MEG recordings were collected while participants performed the cued Alternating Serial Reaction Time task, a visuo-motor task in which directional arrows are displayed and participants respond using response keys.",
+  "keywords": [
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "motor learning"
+    },
+    {
+      "term": "implicit learning"
+    },
+    {
+      "term": "statistical learning"
+    },
+    {
+      "term": "sequence learning"
+    },
+    {
+      "term": "serial reaction time task"
+    },
+    {
+      "term": "visuo-motor task"
+    },
+    {
+      "term": "ASRT"
+    }
+  ],
+  "source_hash": "c55dae30fdca10a69c480ff979db0d97ba69b673fd990058eae8423f36a6bf7f"
 }
