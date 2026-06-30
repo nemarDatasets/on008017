@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on008017-blue)](https://doi.org/10.82901/nemar.on008017)
+
 Summary
 ----------
 This dataset contains magnetoencephalography (MEG) recordings collected while participants performed the cued Alternating Serial Reaction Time task, a visuo-motor task during which arrows are displayed and they must respond with response keys.
