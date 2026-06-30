@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Learning regularities in noise (ASRT MEG)",
-  "description": "This dataset comprises magnetoencephalography (MEG) recordings from participants performing the cued Alternating Serial Reaction Time (ASRT) task, a visuo-motor paradigm requiring rapid responses to directional arrow cues. The ASRT task is designed to investigate implicit learning of sequential regularities embedded within pseudo-random stimulus sequences. This dataset enables investigation of neural mechanisms underlying statistical learning and motor adaptation.",
+  "description": "This dataset comprises magnetoencephalography (MEG) recordings from participants performing the cued Alternating Serial Reaction Time (ASRT) task, a visuo-motor paradigm requiring rapid responses to directional arrow cues. The ASRT task is designed to investigate implicit learning of sequential regularities embedded within pseudo-random stimulus sequences. This dataset enables investigation of neural mechanisms underlying statistical learning.",
   "methods_description": "MEG data were collected while participants performed the cued Alternating Serial Reaction Time task, a visuo-motor task in which directional arrows are displayed and participants respond using response keys.",
   "license": "CC0",
   "dataset_type": "raw",
@@ -28,19 +28,22 @@
       "term": "MEG"
     },
     {
-      "term": "motor learning"
+      "term": "ASRT"
     },
     {
-      "term": "motor adaptation"
+      "term": "BIDS"
     },
     {
       "term": "implicit learning"
     },
     {
-      "term": "serial reaction time task"
+      "term": "motor response"
     },
     {
-      "term": "ASRT"
+      "term": "reaction time"
+    },
+    {
+      "term": "serial learning"
     },
     {
       "term": "statistical learning"
