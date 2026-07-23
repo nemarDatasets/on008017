@@ -1,0 +1,241 @@
+{
+  "dataset_id": "on008017",
+  "version": "1.0.0",
+  "generated_at": "2026-07-23T01:34:27.278Z",
+  "source": {
+    "type": "openneuro",
+    "id": "ds008017"
+  },
+  "complete": false,
+  "completeness": {
+    "files_present": 134,
+    "files_declared": 171,
+    "bytes_present": 239584823244,
+    "bytes_declared": 241678056123,
+    "pct_bytes": 0.9913387549015428
+  },
+  "missing": [
+    {
+      "path": "sourcedata/fiducials/sub01-fid.fif",
+      "key": "SHA256E-s260--4ed4b566b50ff37bbda5ca08d01ac137fa447a383fc8265ad9d20f4042acf8c2.fif",
+      "declared_size": 260,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sourcedata/fiducials/sub02-fid.fif",
+      "key": "SHA256E-s260--8c1b0b90dd8696824fa019c5ed8d82e3d8c91187702a05a063a8dab9a119abe6.fif",
+      "declared_size": 260,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sourcedata/fiducials/sub03-fid.fif",
+      "key": "SHA256E-s260--134b2a9f8adae560ea7325554fbdb83be6bd18042a354d02bce5ef2f82000b84.fif",
+      "declared_size": 260,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sourcedata/fiducials/sub04-fid.fif",
+      "key": "SHA256E-s260--1ed57e04b388012e505aa31eef5c29c3456c47af20af0fa12ba7e2d60c3a5536.fif",
+      "declared_size": 260,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sourcedata/fiducials/sub05-fid.fif",
+      "key": "SHA256E-s260--65b5a0c61ed5a7031e3a688530e1331df6a3aa6cf96fa8fce92aa7e7597d7b11.fif",
+      "declared_size": 260,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sourcedata/fiducials/sub06-fid.fif",
+      "key": "SHA256E-s260--62db59e1c7c0993284a6d6f19bf40e684f2ab2e3a7bb42118991e394c8e6967c.fif",
+      "declared_size": 260,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sourcedata/fiducials/sub07-fid.fif",
+      "key": "SHA256E-s260--8f315fa5e2bc1fad7de40b5f301f3fe79f662c58f76ab7c0e9a1291518b4fbfb.fif",
+      "declared_size": 260,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sourcedata/fiducials/sub08-fid.fif",
+      "key": "SHA256E-s260--ac2528a876132a7113c469488380e00dcf6c101849f26159c8dc6d11fb53a4ee.fif",
+      "declared_size": 260,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sourcedata/fiducials/sub09-fid.fif",
+      "key": "SHA256E-s260--415fbccad3fba9b8ccaa005625f024391beee5bcdbfd5f948ae3de528e43f48e.fif",
+      "declared_size": 260,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sourcedata/fiducials/sub10-fid.fif",
+      "key": "SHA256E-s260--006e72ea71786613cdc685dc98da31003d1d746ffef30dff1caead259a886d08.fif",
+      "declared_size": 260,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sourcedata/fiducials/sub11-fid.fif",
+      "key": "SHA256E-s260--208c2e3486c748e0164a4d48d96d74f743a51fe2db52f5bfb213a6b2f13e11d2.fif",
+      "declared_size": 260,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sourcedata/fiducials/sub12-fid.fif",
+      "key": "SHA256E-s260--9d20d6b67770641d4c75b7b9f620b6cb0a1ff98e7f0d179d7d0d21484e1c2e50.fif",
+      "declared_size": 260,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sourcedata/fiducials/sub13-fid.fif",
+      "key": "SHA256E-s260--b2bb7f6321a4c0ae99fbe0c5f730133d1ce3e77cd3cc7a9ed18440e16429888c.fif",
+      "declared_size": 260,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sourcedata/fiducials/sub14-fid.fif",
+      "key": "SHA256E-s260--292555f2c14b48cadbddd99a9d14ebfbd324d47127e1398f0b6db4d4284f436b.fif",
+      "declared_size": 260,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sourcedata/fiducials/sub15-fid.fif",
+      "key": "SHA256E-s260--7c4bbc3b5570da6d06b3ce71c103118d30e42a3fdcea14c2ee594b149820d4d0.fif",
+      "declared_size": 260,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sourcedata/meg_triggers.xlsx",
+      "key": "SHA256E-s10682--e550e8c0f3719bb3a4d188a5116cca99d0cb2ee854499a942ff4530ec78df750.xlsx",
+      "declared_size": 10682,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sourcedata/partipants_info.csv",
+      "key": "SHA256E-s388--2d28a429657370f3ac906230fbaaa0d93ce87b3ca866b27042a08109e82581a1.csv",
+      "declared_size": 388,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sub-01/anat/sub-01_T1w.nii.gz",
+      "key": "SHA256E-s10914319--9ad2bfa5187c171cc1e43c1bcf5e294f0fc9a3c22ff18bfc8c98cde8e5024ac1.nii.gz",
+      "declared_size": 10914319,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sub-02/anat/sub-02_T1w.nii.gz",
+      "key": "SHA256E-s11033936--e6b30f0e275e89b2e7996239979db39526eb75affe3e50acfb1e544ea9a9aafd.nii.gz",
+      "declared_size": 11033936,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sub-02/meg/sub-02_task-practice_split-02_meg.fif",
+      "key": "SHA256E-s29909256--23c186e7f4c4defe39bf8c8cee26d615dcf9a4863dff99eb3a2e2624bc08c193.fif",
+      "declared_size": 29909256,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sub-04/anat/sub-04_T1w.nii.gz",
+      "key": "SHA256E-s10619717--5b52178df84978a93a62257977b9240e7d6ba9e70397ccf1af23ba8fc4fca6aa.nii.gz",
+      "declared_size": 10619717,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sub-06/meg/sub-06_task-asrt_run-01_split-03_meg.fif",
+      "key": "SHA256E-s13361232--065e465ac7b8fcab80863be3bc2a488aaecd7443bd6443f29f02ca3b40259583.fif",
+      "declared_size": 13361232,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sub-06/meg/sub-06_task-practice_split-02_meg.fif",
+      "key": "SHA256E-s16374996--4d423f8cd836b1892b981cc883e033d7667475932105ed2a86f5d0e04c42ee98.fif",
+      "declared_size": 16374996,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sub-07/anat/sub-07_T1w.nii.gz",
+      "key": "SHA256E-s22249683--67c309607d11aac20de7b6cb4504ed90107689d78be63bbe08145286892e3323.nii.gz",
+      "declared_size": 22249683,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sub-08/anat/sub-08_T1w.nii.gz",
+      "key": "SHA256E-s24376608--00ab6a340151b9cd7d3a1ef88eef205179eaf0c72b5a81dfc5e45781c7aaf02a.nii.gz",
+      "declared_size": 24376608,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sub-09/anat/sub-09_T1w.nii.gz",
+      "key": "SHA256E-s18069029--c027d5fe1b78dd954e37e29a4749853d69ef400d4368f8cdd2f921f8d93c1495.nii.gz",
+      "declared_size": 18069029,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sub-09/meg/sub-09_task-practice_split-02_meg.fif",
+      "key": "SHA256E-s71279576--d62048170de029528b30b3cb74a36e77260172eb275fee86ed29e1410ab26f78.fif",
+      "declared_size": 71279576,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sub-10/anat/sub-10_T1w.nii.gz",
+      "key": "SHA256E-s11762695--daa89e48eb52a802fc9a9bd5e2883d47688fc31d9e22fd4b7c281927801ea7e8.nii.gz",
+      "declared_size": 11762695,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sub-11/meg/sub-11_task-practice_split-02_meg.fif",
+      "key": "SHA256E-s120298424--fabce3435ec410c647c2893cceddc5aca6ddf1a5fc4f165387d8314b8d05ce36.fif",
+      "declared_size": 120298424,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sub-12/anat/sub-12_T1w.nii.gz",
+      "key": "SHA256E-s23314887--1edb218e537d4976dd40bef1a58af192e3aa2e20609071bb701abfd173cc1619.nii.gz",
+      "declared_size": 23314887,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sub-12/meg/sub-12_task-asrt_run-04_split-02_meg.fif",
+      "key": "SHA256E-s1041143247--e5bf8d75daebefb9c60188fbf46437239d52c9ac6dadb1dcf95f91cbcd07976b.fif",
+      "declared_size": 1041143247,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sub-12/meg/sub-12_task-practice_split-02_meg.fif",
+      "key": "SHA256E-s42477148--d7cdc81d827af889295e51f14bb164513c0a6d1ea40174f5825bacb763832e06.fif",
+      "declared_size": 42477148,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sub-13/anat/sub-13_T1w.nii.gz",
+      "key": "SHA256E-s11046972--f96fd08abbc170a489b2180b024ea701559056d6b04d434ebf4443a1d1ebf0fd.nii.gz",
+      "declared_size": 11046972,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sub-14/anat/sub-14_T1w.nii.gz",
+      "key": "SHA256E-s10973187--72b39b3995c925cdd2845c13b67daa9694b2603150c1e565603e9b07ecaa3fdf.nii.gz",
+      "declared_size": 10973187,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sub-14/meg/sub-14_task-practice_split-02_meg.fif",
+      "key": "SHA256E-s460838464--510f775b9b32b8d081285e8cdc3504f43d2483b8ad845d2b83e9aae81068914d.fif",
+      "declared_size": 460838464,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sub-15/anat/sub-15_T1w.nii.gz",
+      "key": "SHA256E-s26416743--2162c831625e5d3ecbce4dc0244a942a9d1163b420068d87f949408e0e7315e2.nii.gz",
+      "declared_size": 26416743,
+      "reason": "zero_byte"
+    },
+    {
+      "path": "sub-15/meg/sub-15_task-practice_split-02_meg.fif",
+      "key": "SHA256E-s102756268--a8aa9eeeb6321ebde484be4e408bfffda60c3538e056145eba70f7e67028ca02.fif",
+      "declared_size": 102756268,
+      "reason": "zero_byte"
+    }
+  ]
+}
