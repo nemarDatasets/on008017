@@ -1,18 +1,26 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Learning regularities in noise (ASRT MEG)",
-  "description": "This dataset comprises magnetoencephalography (MEG) recordings from participants performing the cued Alternating Serial Reaction Time (ASRT) task, a visuo-motor paradigm requiring rapid responses to directional arrow cues. The ASRT task is designed to investigate implicit learning of sequential regularities embedded within pseudo-random stimulus sequences. This dataset enables investigation of neural mechanisms underlying statistical learning.",
-  "methods_description": "MEG data were collected while participants performed the cued Alternating Serial Reaction Time task, a visuo-motor task in which directional arrows are displayed and participants respond using response keys.",
+  "description": "This dataset comprises magnetoencephalography (MEG) recordings from participants performing a cued Alternating Serial Reaction Time Task (ASRT), a visuo-motor paradigm designed to investigate implicit learning of regularities embedded within noise. The task requires participants to respond to sequentially displayed arrow stimuli using response keys, enabling analysis of statistical learning mechanisms in the brain. The dataset is intended to support research on procedural and sequence learning using MEG neuroimaging.",
+  "methods_description": "Participants performed a cued Alternating Serial Reaction Time Task in which arrows were displayed on screen and they responded using response keys, while MEG recordings were collected.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
-    "Coumarane Tirou": {},
+    "Coumarane Tirou": {
+      "orcid": "0009-0003-7572-2518"
+    },
     "Oussame Abdoun": {},
     "Teodóra Vékony": {},
-    "Laure Tosatto": {},
-    "Andrea Brovelli": {},
-    "Marine Vernet": {},
+    "Laure Tosatto": {
+      "orcid": "0000-0001-9008-9341"
+    },
+    "Andrea Brovelli": {
+      "orcid": "0000-0002-5342-1330"
+    },
+    "Marine Vernet": {
+      "orcid": "0000-0001-7331-3567"
+    },
     "Dezső Németh": {},
     "Romain Quentin": {
       "orcid": "0000-0001-7659-3605"
@@ -25,25 +33,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
     },
     {
-      "term": "MEG"
-    },
-    {
-      "term": "ASRT"
-    },
-    {
-      "term": "BIDS"
-    },
-    {
       "term": "implicit learning"
     },
     {
-      "term": "motor response"
+      "term": "sequence learning"
     },
     {
-      "term": "reaction time"
-    },
-    {
-      "term": "serial learning"
+      "term": "reaction time task"
     },
     {
       "term": "statistical learning"
@@ -56,7 +52,7 @@
     {
       "identifier": "10.1038/s41467-026-74824-0",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/on008017",
@@ -75,11 +71,6 @@
     },
     {
       "identifier": "10.1038/sdata.2018.110",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.1038/s41467-024-74824-0",
       "identifier_type": "DOI",
       "relation_type": "References"
     },
